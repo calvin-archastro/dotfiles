@@ -97,6 +97,10 @@ mkdir -p "$HOME/.config/herdr"
 link "$DOTFILES/herdr/config.toml" "$HOME/.config/herdr/config.toml"
 link "$DOTFILES/herdr/focus-workspace-position" "$HOME/.config/herdr/focus-workspace-position"
 
+# gih: gh against github.com (GH_HOST is set to Stripe's GHE by default)
+mkdir -p "$HOME/.local/bin"
+link "$DOTFILES/bin/gih" "$HOME/.local/bin/gih"
+
 # -- cmux CLI ------------------------------------------------------------------
 if [ -x "/Applications/cmux.app/Contents/MacOS/cmux" ]; then
   mkdir -p "$HOME/.local/bin"
