@@ -1,0 +1,30 @@
+# =============================================================================
+# Ghostty config for cmux — matching WezTerm setup
+# =============================================================================
+
+# -- Font --------------------------------------------------------------------
+font-family = FiraCode Nerd Font
+font-style = Medium
+font-size = 17
+adjust-cell-height = 15%
+
+# -- Theme -------------------------------------------------------------------
+theme = Nord
+
+# -- Cursor ------------------------------------------------------------------
+cursor-style = bar
+cursor-style-blink = false
+
+# -- Window ------------------------------------------------------------------
+window-decoration = true
+confirm-close-surface = false
+
+# -- Rendering ---------------------------------------------------------------
+font-thicken = true
+
+# -- Input -------------------------------------------------------------------
+# Prevent Alt from composing special characters (matches WezTerm config)
+macos-option-as-alt = true
+
+# -- Selection ---------------------------------------------------------------
+copy-on-select = clipboard

@@ -1,0 +1,14 @@
+command_timeout = 200
+
+# Only run these modules — skip all language/tool detection
+format = """$directory$git_branch$git_status$cmd_duration\n$character"""
+
+[directory]
+truncation_length = 3
+
+[cmd_duration]
+min_time = 2000
+
+[character]
+success_symbol = "[❯](bold green)"
+error_symbol = "[❯](bold red)"
