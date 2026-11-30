@@ -2,6 +2,9 @@
 # Ghostty config for cmux — matching WezTerm setup
 # =============================================================================
 
+# -- Shell -------------------------------------------------------------------
+command = /opt/homebrew/bin/fish
+
 # -- Font --------------------------------------------------------------------
 font-family = FiraCode Nerd Font
 font-style = Medium
